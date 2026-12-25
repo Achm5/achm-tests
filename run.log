@@ -1,0 +1,274 @@
+06:47:00 Android 33 Physical size: 1080x2340 Physical density: 440
+06:47:00 === установка, готовая программа, первый подход
+Failure [DELETE_FAILED_INTERNAL_ERROR]
+
+Performing Streamed Install
+adb: failed to install new/achm.apk: Failure [INSTALL_FAILED_NO_MATCHING_ABIS: INSTALL_FAILED_NO_MATCHING_ABIS: Failed to extract native libraries, res=-113]
+
+
+06:49:08     'Fri, Dec 25 Fri, Dec 25' TextView [103, 226, 1021, 287] clickable
+06:49:08     'Gmail Gmail' TextView [310, 1413, 519, 1685] clickable
+06:49:08     'Photos Photos' TextView [561, 1413, 770, 1685] clickable
+06:49:08     'YouTube YouTube' TextView [812, 1413, 1021, 1685] clickable
+06:49:08     'Home' View [0, 136, 1080, 2274]
+06:49:08     'Phone Phone' TextView [73, 1788, 255, 1993] clickable
+06:49:08     'Messages Messages' TextView [324, 1788, 506, 1993] clickable
+06:49:08     'Chrome Chrome' TextView [575, 1788, 757, 1993] clickable
+06:49:08     'Gmail Predicted app: Gmail' TextView [826, 1788, 1007, 1993] clickable
+06:49:08     'Search' FrameLayout [72, 2052, 1007, 2225] clickable
+06:49:08     'Google app' ImageView [83, 2072, 215, 2204] clickable
+06:49:08     'Voice search' ImageView [732, 2052, 864, 2225] clickable
+06:49:08     'Google Lens' ImageButton [864, 2052, 996, 2225] clickable
+Traceback (most recent call last):
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 244, in deco
+    f()
+    ~^^
+  File "/home/runner/work/achm-tests/achm-tests/stress.py", line 122, in _
+    tap_until(re.compile('^(Дальше|Next)$'), 'Русский')
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 118, in tap_until
+    tap(text, timeout=timeout, pause=3)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 108, in tap
+    m = wait(text, timeout, exact)
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 90, in wait
+    raise AssertionError(f'нет на экране: {text if isinstance(text, str) else text.pattern!r}')
+AssertionError: нет на экране: '^(Дальше|Next)$'
+06:49:08 последние завершения процесса []
+06:49:08 === одновременно идёт одна тренировка
+06:49:59     'Fri, Dec 25 Fri, Dec 25' TextView [103, 226, 1021, 287] clickable
+06:49:59     'Gmail Gmail' TextView [310, 1413, 519, 1685] clickable
+06:49:59     'Photos Photos' TextView [561, 1413, 770, 1685] clickable
+06:49:59     'YouTube YouTube' TextView [812, 1413, 1021, 1685] clickable
+06:49:59     'Home' View [0, 136, 1080, 2274]
+06:49:59     'Phone Phone' TextView [73, 1788, 255, 1993] clickable
+06:49:59     'Messages Messages' TextView [324, 1788, 506, 1993] clickable
+06:49:59     'Chrome Chrome' TextView [575, 1788, 757, 1993] clickable
+06:49:59     'Gmail Predicted app: Gmail' TextView [826, 1788, 1007, 1993] clickable
+06:49:59     'Search' FrameLayout [72, 2052, 1007, 2225] clickable
+06:49:59     'Google app' ImageView [83, 2072, 215, 2204] clickable
+06:49:59     'Voice search' ImageView [732, 2052, 864, 2225] clickable
+06:49:59     'Google Lens' ImageButton [864, 2052, 996, 2225] clickable
+Traceback (most recent call last):
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 244, in deco
+    f()
+    ~^^
+  File "/home/runner/work/achm-tests/achm-tests/stress.py", line 146, in _
+    home()
+    ~~~~^^
+  File "/home/runner/work/achm-tests/achm-tests/stress.py", line 75, in home
+    raise AssertionError('не вернулись на главный экран')
+AssertionError: не вернулись на главный экран
+06:50:00 последние завершения процесса []
+06:50:00 === процесс убит сразу после нажатия: подходы не теряются и не двоятся
+06:50:51     'Fri, Dec 25 Fri, Dec 25' TextView [103, 226, 1021, 287] clickable
+06:50:51     'Gmail Gmail' TextView [310, 1413, 519, 1685] clickable
+06:50:51     'Photos Photos' TextView [561, 1413, 770, 1685] clickable
+06:50:51     'YouTube YouTube' TextView [812, 1413, 1021, 1685] clickable
+06:50:51     'Home' View [0, 136, 1080, 2274]
+06:50:51     'Phone Phone' TextView [73, 1788, 255, 1993] clickable
+06:50:51     'Messages Messages' TextView [324, 1788, 506, 1993] clickable
+06:50:51     'Chrome Chrome' TextView [575, 1788, 757, 1993] clickable
+06:50:51     'Gmail Predicted app: Gmail' TextView [826, 1788, 1007, 1993] clickable
+06:50:51     'Search' FrameLayout [72, 2052, 1007, 2225] clickable
+06:50:51     'Google app' ImageView [83, 2072, 215, 2204] clickable
+06:50:51     'Voice search' ImageView [732, 2052, 864, 2225] clickable
+06:50:51     'Google Lens' ImageButton [864, 2052, 996, 2225] clickable
+Traceback (most recent call last):
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 244, in deco
+    f()
+    ~^^
+  File "/home/runner/work/achm-tests/achm-tests/stress.py", line 159, in _
+    workout()
+    ~~~~~~~^^
+  File "/home/runner/work/achm-tests/achm-tests/stress.py", line 107, in workout
+    home()
+    ~~~~^^
+  File "/home/runner/work/achm-tests/achm-tests/stress.py", line 75, in home
+    raise AssertionError('не вернулись на главный экран')
+AssertionError: не вернулись на главный экран
+06:50:52 последние завершения процесса []
+06:50:52 === уведомление живёт без экрана тренировки
+06:51:43     'Fri, Dec 25 Fri, Dec 25' TextView [103, 226, 1021, 287] clickable
+06:51:43     'Gmail Gmail' TextView [310, 1413, 519, 1685] clickable
+06:51:43     'Photos Photos' TextView [561, 1413, 770, 1685] clickable
+06:51:43     'YouTube YouTube' TextView [812, 1413, 1021, 1685] clickable
+06:51:43     'Home' View [0, 136, 1080, 2274]
+06:51:43     'Phone Phone' TextView [73, 1788, 255, 1993] clickable
+06:51:43     'Messages Messages' TextView [324, 1788, 506, 1993] clickable
+06:51:43     'Chrome Chrome' TextView [575, 1788, 757, 1993] clickable
+06:51:43     'Gmail Predicted app: Gmail' TextView [826, 1788, 1007, 1993] clickable
+06:51:43     'Search' FrameLayout [72, 2052, 1007, 2225] clickable
+06:51:43     'Google app' ImageView [83, 2072, 215, 2204] clickable
+06:51:43     'Voice search' ImageView [732, 2052, 864, 2225] clickable
+06:51:43     'Google Lens' ImageButton [864, 2052, 996, 2225] clickable
+Traceback (most recent call last):
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 244, in deco
+    f()
+    ~^^
+  File "/home/runner/work/achm-tests/achm-tests/stress.py", line 173, in _
+    workout()
+    ~~~~~~~^^
+  File "/home/runner/work/achm-tests/achm-tests/stress.py", line 107, in workout
+    home()
+    ~~~~^^
+  File "/home/runner/work/achm-tests/achm-tests/stress.py", line 75, in home
+    raise AssertionError('не вернулись на главный экран')
+AssertionError: не вернулись на главный экран
+06:51:44 последние завершения процесса []
+06:51:44 === «Не сохранять действия»: экран выгружен в фоне
+06:52:35     'Fri, Dec 25 Fri, Dec 25' TextView [103, 226, 1021, 287] clickable
+06:52:35     'Gmail Gmail' TextView [310, 1413, 519, 1685] clickable
+06:52:35     'Photos Photos' TextView [561, 1413, 770, 1685] clickable
+06:52:35     'YouTube YouTube' TextView [812, 1413, 1021, 1685] clickable
+06:52:35     'Home' View [0, 136, 1080, 2274]
+06:52:35     'Phone Phone' TextView [73, 1788, 255, 1993] clickable
+06:52:35     'Messages Messages' TextView [324, 1788, 506, 1993] clickable
+06:52:35     'Chrome Chrome' TextView [575, 1788, 757, 1993] clickable
+06:52:35     'Gmail Predicted app: Gmail' TextView [826, 1788, 1007, 1993] clickable
+06:52:35     'Search' FrameLayout [72, 2052, 1007, 2225] clickable
+06:52:35     'Google app' ImageView [83, 2072, 215, 2204] clickable
+06:52:35     'Voice search' ImageView [732, 2052, 864, 2225] clickable
+06:52:35     'Google Lens' ImageButton [864, 2052, 996, 2225] clickable
+Traceback (most recent call last):
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 244, in deco
+    f()
+    ~^^
+  File "/home/runner/work/achm-tests/achm-tests/stress.py", line 198, in _
+    workout()
+    ~~~~~~~^^
+  File "/home/runner/work/achm-tests/achm-tests/stress.py", line 107, in workout
+    home()
+    ~~~~^^
+  File "/home/runner/work/achm-tests/achm-tests/stress.py", line 75, in home
+    raise AssertionError('не вернулись на главный экран')
+AssertionError: не вернулись на главный экран
+06:52:36 последние завершения процесса []
+06:52:36 === поворот, крупный шрифт и мелкий экран
+06:53:27     'Fri, Dec 25 Fri, Dec 25' TextView [103, 226, 1021, 287] clickable
+06:53:27     'Gmail Gmail' TextView [310, 1413, 519, 1685] clickable
+06:53:27     'Photos Photos' TextView [561, 1413, 770, 1685] clickable
+06:53:27     'YouTube YouTube' TextView [812, 1413, 1021, 1685] clickable
+06:53:27     'Home' View [0, 136, 1080, 2274]
+06:53:27     'Phone Phone' TextView [73, 1788, 255, 1993] clickable
+06:53:27     'Messages Messages' TextView [324, 1788, 506, 1993] clickable
+06:53:27     'Chrome Chrome' TextView [575, 1788, 757, 1993] clickable
+06:53:27     'Gmail Predicted app: Gmail' TextView [826, 1788, 1007, 1993] clickable
+06:53:27     'Search' FrameLayout [72, 2052, 1007, 2225] clickable
+06:53:27     'Google app' ImageView [83, 2072, 215, 2204] clickable
+06:53:27     'Voice search' ImageView [732, 2052, 864, 2225] clickable
+06:53:27     'Google Lens' ImageButton [864, 2052, 996, 2225] clickable
+Traceback (most recent call last):
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 244, in deco
+    f()
+    ~^^
+  File "/home/runner/work/achm-tests/achm-tests/stress.py", line 214, in _
+    workout()
+    ~~~~~~~^^
+  File "/home/runner/work/achm-tests/achm-tests/stress.py", line 107, in workout
+    home()
+    ~~~~^^
+  File "/home/runner/work/achm-tests/achm-tests/stress.py", line 75, in home
+    raise AssertionError('не вернулись на главный экран')
+AssertionError: не вернулись на главный экран
+06:53:32 последние завершения процесса []
+06:53:32 === завершение двойным нажатием
+06:54:23     'Fri, Dec 25 Fri, Dec 25' TextView [103, 226, 1021, 287] clickable
+06:54:23     'Gmail Gmail' TextView [310, 1413, 519, 1685] clickable
+06:54:23     'Photos Photos' TextView [561, 1413, 770, 1685] clickable
+06:54:23     'YouTube YouTube' TextView [812, 1413, 1021, 1685] clickable
+06:54:23     'Home' View [0, 136, 1080, 2274]
+06:54:23     'Phone Phone' TextView [73, 1788, 255, 1993] clickable
+06:54:23     'Messages Messages' TextView [324, 1788, 506, 1993] clickable
+06:54:23     'Chrome Chrome' TextView [575, 1788, 757, 1993] clickable
+06:54:23     'Gmail Predicted app: Gmail' TextView [826, 1788, 1007, 1993] clickable
+06:54:23     'Search' FrameLayout [72, 2052, 1007, 2225] clickable
+06:54:23     'Google app' ImageView [83, 2072, 215, 2204] clickable
+06:54:23     'Voice search' ImageView [732, 2052, 864, 2225] clickable
+06:54:23     'Google Lens' ImageButton [864, 2052, 996, 2225] clickable
+Traceback (most recent call last):
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 244, in deco
+    f()
+    ~^^
+  File "/home/runner/work/achm-tests/achm-tests/stress.py", line 234, in _
+    workout()
+    ~~~~~~~^^
+  File "/home/runner/work/achm-tests/achm-tests/stress.py", line 107, in workout
+    home()
+    ~~~~^^
+  File "/home/runner/work/achm-tests/achm-tests/stress.py", line 75, in home
+    raise AssertionError('не вернулись на главный экран')
+AssertionError: не вернулись на главный экран
+06:54:24 последние завершения процесса []
+06:54:24 === числа не из этого мира
+06:55:15     'Fri, Dec 25 Fri, Dec 25' TextView [103, 226, 1021, 287] clickable
+06:55:15     'Gmail Gmail' TextView [310, 1413, 519, 1685] clickable
+06:55:15     'Photos Photos' TextView [561, 1413, 770, 1685] clickable
+06:55:15     'YouTube YouTube' TextView [812, 1413, 1021, 1685] clickable
+06:55:15     'Home' View [0, 136, 1080, 2274]
+06:55:15     'Phone Phone' TextView [73, 1788, 255, 1993] clickable
+06:55:15     'Messages Messages' TextView [324, 1788, 506, 1993] clickable
+06:55:15     'Chrome Chrome' TextView [575, 1788, 757, 1993] clickable
+06:55:15     'Gmail Predicted app: Gmail' TextView [826, 1788, 1007, 1993] clickable
+06:55:15     'Search' FrameLayout [72, 2052, 1007, 2225] clickable
+06:55:15     'Google app' ImageView [83, 2072, 215, 2204] clickable
+06:55:15     'Voice search' ImageView [732, 2052, 864, 2225] clickable
+06:55:15     'Google Lens' ImageButton [864, 2052, 996, 2225] clickable
+Traceback (most recent call last):
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 244, in deco
+    f()
+    ~^^
+  File "/home/runner/work/achm-tests/achm-tests/stress.py", line 257, in _
+    tab('Питание')
+    ~~~^^^^^^^^^^^
+  File "/home/runner/work/achm-tests/achm-tests/stress.py", line 79, in tab
+    home()
+    ~~~~^^
+  File "/home/runner/work/achm-tests/achm-tests/stress.py", line 75, in home
+    raise AssertionError('не вернулись на главный экран')
+AssertionError: не вернулись на главный экран
+06:55:15 последние завершения процесса []
+06:55:15 === все языки: каждая вкладка
+Traceback (most recent call last):
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 244, in deco
+    f()
+    ~^^
+  File "/home/runner/work/achm-tests/achm-tests/stress.py", line 474, in _
+    sql(f"UPDATE app_state_entries SET value='{code}' WHERE key='lang';")
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/achm-tests/achm-tests/stress.py", line 36, in sql
+    assert 'Error' not in r and 'unable' not in r, f'{q}: {r}'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: UPDATE app_state_entries SET value='hy' WHERE key='lang';: Error: unable to open database "/data/data/ru.personal.trainlog/files/trainlog.sqlite": unable to open database file
+06:55:17 последние завершения процесса []
+06:55:17 === случайные нажатия
+06:55:21 1 ['arg="--pct-anyevent" mCurArgData="null" mNextArg=11 argwas="--pct-anyevent" nextarg="0"', 'data="0"', 'arg="--ignore-security-exceptions" mCurArgData="null" mNextArg=13 argwas="--ignore-security-exceptions" nextarg="-v"']
+Traceback (most recent call last):
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 244, in deco
+    f()
+    ~^^
+  File "/home/runner/work/achm-tests/achm-tests/stress.py", line 540, in _
+    healthy()
+    ~~~~~~~^^
+  File "/home/runner/work/achm-tests/achm-tests/stress.py", line 42, in healthy
+    r = sql('PRAGMA integrity_check;')
+  File "/home/runner/work/achm-tests/achm-tests/stress.py", line 36, in sql
+    assert 'Error' not in r and 'unable' not in r, f'{q}: {r}'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: PRAGMA integrity_check;: Error: unable to open database "/data/data/ru.personal.trainlog/files/trainlog.sqlite": unable to open database file
+06:55:31 последние завершения процесса []
+06:55:31 === журнал ошибок приложения пуст
+
+06:55:31 OK  журнал ошибок приложения пуст (0 с)
+FAIL  установка, готовая программа, первый подход: нет на экране: '^(Дальше|Next)$'
+FAIL  одновременно идёт одна тренировка: не вернулись на главный экран
+FAIL  процесс убит сразу после нажатия: подходы не теряются и не двоятся: не вернулись на главный экран
+FAIL  уведомление живёт без экрана тренировки: не вернулись на главный экран
+FAIL  «Не сохранять действия»: экран выгружен в фоне: не вернулись на главный экран
+FAIL  поворот, крупный шрифт и мелкий экран: не вернулись на главный экран
+FAIL  завершение двойным нажатием: не вернулись на главный экран
+FAIL  числа не из этого мира: не вернулись на главный экран
+FAIL  все языки: каждая вкладка: UPDATE app_state_entries SET value='hy' WHERE key='lang';: Error: unable to open database "/data/data/ru.personal.trainlog/files/trainlog.sqlite": unable to open database file
+FAIL  случайные нажатия: PRAGMA integrity_check;: Error: unable to open database "/data/data/ru.personal.trainlog/files/trainlog.sqlite": unable to open database file
+OK    журнал ошибок приложения пуст
+

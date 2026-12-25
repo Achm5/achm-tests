@@ -1,0 +1,11 @@
+FAIL  установка, готовая программа, первый подход: нет на экране: '^(Дальше|Next)$'
+FAIL  одновременно идёт одна тренировка: не вернулись на главный экран
+FAIL  процесс убит сразу после нажатия: подходы не теряются и не двоятся: не вернулись на главный экран
+FAIL  уведомление живёт без экрана тренировки: не вернулись на главный экран
+FAIL  «Не сохранять действия»: экран выгружен в фоне: не вернулись на главный экран
+FAIL  поворот, крупный шрифт и мелкий экран: не вернулись на главный экран
+FAIL  завершение двойным нажатием: не вернулись на главный экран
+FAIL  числа не из этого мира: не вернулись на главный экран
+FAIL  все языки: каждая вкладка: UPDATE app_state_entries SET value='hy' WHERE key='lang';: Error: unable to open database "/data/data/ru.personal.trainlog/files/trainlog.sqlite": unable to open database file
+FAIL  случайные нажатия: PRAGMA integrity_check;: Error: unable to open database "/data/data/ru.personal.trainlog/files/trainlog.sqlite": unable to open database file
+OK    журнал ошибок приложения пуст
