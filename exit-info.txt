@@ -1,0 +1,60 @@
+ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 1970-01-01 00:00:00.000
+  package: ru.personal.trainlog
+    Historical Process Exit for uid=10192
+        ApplicationExitInfo #0:
+          timestamp=2027-01-01 07:40:55.156 pid=16972 realUid=10192 packageUid=10192 definingUid=10192 user=0
+          process=ru.personal.trainlog reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 description=stop ru.personal.trainlog due to from pid 17015 state=empty trace=null
+        ApplicationExitInfo #1:
+          timestamp=2027-01-01 07:40:47.941 pid=16917 realUid=10192 packageUid=10192 definingUid=10192 user=0
+          process=ru.personal.trainlog reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 description=stop ru.personal.trainlog due to from pid 16961 state=empty trace=null
+        ApplicationExitInfo #2:
+          timestamp=2027-01-01 07:40:40.845 pid=16862 realUid=10192 packageUid=10192 definingUid=10192 user=0
+          process=ru.personal.trainlog reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 description=stop ru.personal.trainlog due to from pid 16906 state=empty trace=null
+        ApplicationExitInfo #3:
+          timestamp=2027-01-01 07:40:33.663 pid=16802 realUid=10192 packageUid=10192 definingUid=10192 user=0
+          process=ru.personal.trainlog reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 description=stop ru.personal.trainlog due to from pid 16851 state=empty trace=null
+        ApplicationExitInfo #4:
+          timestamp=2027-01-01 07:40:26.404 pid=14266 realUid=10192 packageUid=10192 definingUid=10192 user=0
+          process=ru.personal.trainlog reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=286MB rss=438MB description=stop ru.personal.trainlog due to from pid 16788 state=empty trace=null
+        ApplicationExitInfo #5:
+          timestamp=2027-01-01 07:36:28.060 pid=12202 realUid=10192 packageUid=10192 definingUid=10192 user=0
+          process=ru.personal.trainlog reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=153MB rss=265MB description=stop ru.personal.trainlog due to from pid 14131 state=empty trace=null
+        ApplicationExitInfo #6:
+          timestamp=2026-12-25 07:33:01.315 pid=9542 realUid=10192 packageUid=10192 definingUid=10192 user=0
+          process=ru.personal.trainlog reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=298MB rss=456MB description=stop ru.personal.trainlog due to from pid 12180 state=empty trace=null
+        ApplicationExitInfo #7:
+          timestamp=2026-12-25 07:12:16.262 pid=7805 realUid=10192 packageUid=10192 definingUid=10192 user=0
+          process=ru.personal.trainlog reason=2 (SIGNALED) subreason=0 (UNKNOWN) status=9
+          importance=100 pss=266MB rss=423MB description=null state=empty trace=null
+        ApplicationExitInfo #8:
+          timestamp=2026-12-25 07:09:36.775 pid=7722 realUid=10192 packageUid=10192 definingUid=10192 user=0
+          process=ru.personal.trainlog reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 description=stop ru.personal.trainlog due to from pid 7770 state=empty trace=null
+        ApplicationExitInfo #9:
+          timestamp=2026-12-25 07:09:29.557 pid=7667 realUid=10192 packageUid=10192 definingUid=10192 user=0
+          process=ru.personal.trainlog reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 description=stop ru.personal.trainlog due to from pid 7711 state=empty trace=null
+        ApplicationExitInfo #10:
+          timestamp=2026-12-25 07:09:22.283 pid=7613 realUid=10192 packageUid=10192 definingUid=10192 user=0
+          process=ru.personal.trainlog reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 description=stop ru.personal.trainlog due to from pid 7656 state=empty trace=null
+        ApplicationExitInfo #11:
+          timestamp=2026-12-25 07:09:15.023 pid=7552 realUid=10192 packageUid=10192 definingUid=10192 user=0
+          process=ru.personal.trainlog reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 description=stop ru.personal.trainlog due to from pid 7602 state=empty trace=null
+        ApplicationExitInfo #12:
+          timestamp=2026-12-25 07:09:07.677 pid=7488 realUid=10192 packageUid=10192 definingUid=10192 user=0
+          process=ru.personal.trainlog reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=0.00 rss=0.00 description=stop ru.personal.trainlog due to from pid 7541 state=empty trace=null
+        ApplicationExitInfo #13:
+          timestamp=2026-12-25 07:09:00.216 pid=5777 realUid=10192 packageUid=10192 definingUid=10192 user=0
+          process=ru.personal.trainlog reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          importance=100 pss=213MB rss=364MB description=stop ru.personal.trainlog due to from pid 7471 state=empty trace=null
