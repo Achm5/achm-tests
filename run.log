@@ -1,0 +1,358 @@
+06:46:43 === подготовка: программа, разминка с весом, PIN
+Failure [DELETE_FAILED_INTERNAL_ERROR]
+
+Performing Streamed Install
+adb: failed to install new/achm.apk: Failure [INSTALL_FAILED_NO_MATCHING_ABIS: INSTALL_FAILED_NO_MATCHING_ABIS: Failed to extract native libraries, res=-113]
+
+
+06:48:50     'Fri, Dec 25 Fri, Dec 25' TextView [103, 226, 1021, 287] clickable
+06:48:50     'Gmail Gmail' TextView [310, 1413, 519, 1685] clickable
+06:48:50     'Photos Photos' TextView [561, 1413, 770, 1685] clickable
+06:48:50     'YouTube YouTube' TextView [812, 1413, 1021, 1685] clickable
+06:48:50     'Home' View [0, 136, 1080, 2274]
+06:48:50     'Phone Phone' TextView [73, 1788, 255, 1993] clickable
+06:48:50     'Messages Messages' TextView [324, 1788, 506, 1993] clickable
+06:48:50     'Chrome Chrome' TextView [575, 1788, 757, 1993] clickable
+06:48:50     'Gmail Predicted app: Gmail' TextView [826, 1788, 1007, 1993] clickable
+06:48:50     'Search' FrameLayout [72, 2052, 1007, 2225] clickable
+06:48:50     'Google app' ImageView [83, 2072, 215, 2204] clickable
+06:48:50     'Voice search' ImageView [732, 2052, 864, 2225] clickable
+06:48:50     'Google Lens' ImageButton [864, 2052, 996, 2225] clickable
+Traceback (most recent call last):
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 244, in deco
+    f()
+    ~^^
+  File "/home/runner/work/achm-tests/achm-tests/notify.py", line 57, in _
+    tap_until(re.compile('^(Дальше|Next)$'), 'Русский')
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 118, in tap_until
+    tap(text, timeout=timeout, pause=3)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 108, in tap
+    m = wait(text, timeout, exact)
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 90, in wait
+    raise AssertionError(f'нет на экране: {text if isinstance(text, str) else text.pattern!r}')
+AssertionError: нет на экране: '^(Дальше|Next)$'
+06:48:51 последние завершения процесса []
+06:48:51 === «По плану» при включённом PIN, повтор 1
+06:50:00     'Fri, Dec 25 Fri, Dec 25' TextView [103, 226, 1021, 287] clickable
+06:50:00     'Gmail Gmail' TextView [310, 1413, 519, 1685] clickable
+06:50:00     'Photos Photos' TextView [561, 1413, 770, 1685] clickable
+06:50:00     'YouTube YouTube' TextView [812, 1413, 1021, 1685] clickable
+06:50:00     'Home' View [0, 136, 1080, 2274]
+06:50:00     'Phone Phone' TextView [73, 1788, 255, 1993] clickable
+06:50:00     'Messages Messages' TextView [324, 1788, 506, 1993] clickable
+06:50:00     'Chrome Chrome' TextView [575, 1788, 757, 1993] clickable
+06:50:00     'Gmail Predicted app: Gmail' TextView [826, 1788, 1007, 1993] clickable
+06:50:00     'Search' FrameLayout [72, 2052, 1007, 2225] clickable
+06:50:00     'Google app' ImageView [83, 2072, 215, 2204] clickable
+06:50:00     'Voice search' ImageView [732, 2052, 864, 2225] clickable
+06:50:00     'Google Lens' ImageButton [864, 2052, 996, 2225] clickable
+Traceback (most recent call last):
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 244, in deco
+    f()
+    ~^^
+  File "/home/runner/work/achm-tests/achm-tests/notify.py", line 132, in <lambda>
+    case(f'«По плану» при включённом PIN, повтор {i}')(lambda i=i: round_(i))
+                                                                   ~~~~~~^^^
+  File "/home/runner/work/achm-tests/achm-tests/notify.py", line 88, in round_
+    launch('Введите PIN')
+    ~~~~~~^^^^^^^^^^^^^^^
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 207, in launch
+    wait(wait_for, 60)
+    ~~~~^^^^^^^^^^^^^^
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 90, in wait
+    raise AssertionError(f'нет на экране: {text if isinstance(text, str) else text.pattern!r}')
+AssertionError: нет на экране: 'Введите PIN'
+06:50:01 последние завершения процесса []
+06:50:01 === «По плану» при включённом PIN, повтор 2
+06:51:10     'Fri, Dec 25 Fri, Dec 25' TextView [103, 226, 1021, 287] clickable
+06:51:10     'Gmail Gmail' TextView [310, 1413, 519, 1685] clickable
+06:51:10     'Photos Photos' TextView [561, 1413, 770, 1685] clickable
+06:51:10     'YouTube YouTube' TextView [812, 1413, 1021, 1685] clickable
+06:51:10     'Home' View [0, 136, 1080, 2274]
+06:51:10     'Phone Phone' TextView [73, 1788, 255, 1993] clickable
+06:51:10     'Messages Messages' TextView [324, 1788, 506, 1993] clickable
+06:51:10     'Chrome Chrome' TextView [575, 1788, 757, 1993] clickable
+06:51:10     'Gmail Predicted app: Gmail' TextView [826, 1788, 1007, 1993] clickable
+06:51:10     'Search' FrameLayout [72, 2052, 1007, 2225] clickable
+06:51:10     'Google app' ImageView [83, 2072, 215, 2204] clickable
+06:51:10     'Voice search' ImageView [732, 2052, 864, 2225] clickable
+06:51:10     'Google Lens' ImageButton [864, 2052, 996, 2225] clickable
+Traceback (most recent call last):
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 244, in deco
+    f()
+    ~^^
+  File "/home/runner/work/achm-tests/achm-tests/notify.py", line 132, in <lambda>
+    case(f'«По плану» при включённом PIN, повтор {i}')(lambda i=i: round_(i))
+                                                                   ~~~~~~^^^
+  File "/home/runner/work/achm-tests/achm-tests/notify.py", line 88, in round_
+    launch('Введите PIN')
+    ~~~~~~^^^^^^^^^^^^^^^
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 207, in launch
+    wait(wait_for, 60)
+    ~~~~^^^^^^^^^^^^^^
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 90, in wait
+    raise AssertionError(f'нет на экране: {text if isinstance(text, str) else text.pattern!r}')
+AssertionError: нет на экране: 'Введите PIN'
+06:51:11 последние завершения процесса []
+06:51:11 === «По плану» при включённом PIN, повтор 3
+06:52:20     'Fri, Dec 25 Fri, Dec 25' TextView [103, 226, 1021, 287] clickable
+06:52:20     'Gmail Gmail' TextView [310, 1413, 519, 1685] clickable
+06:52:20     'Photos Photos' TextView [561, 1413, 770, 1685] clickable
+06:52:20     'YouTube YouTube' TextView [812, 1413, 1021, 1685] clickable
+06:52:20     'Home' View [0, 136, 1080, 2274]
+06:52:20     'Phone Phone' TextView [73, 1788, 255, 1993] clickable
+06:52:20     'Messages Messages' TextView [324, 1788, 506, 1993] clickable
+06:52:20     'Chrome Chrome' TextView [575, 1788, 757, 1993] clickable
+06:52:20     'Gmail Predicted app: Gmail' TextView [826, 1788, 1007, 1993] clickable
+06:52:20     'Search' FrameLayout [72, 2052, 1007, 2225] clickable
+06:52:20     'Google app' ImageView [83, 2072, 215, 2204] clickable
+06:52:20     'Voice search' ImageView [732, 2052, 864, 2225] clickable
+06:52:20     'Google Lens' ImageButton [864, 2052, 996, 2225] clickable
+Traceback (most recent call last):
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 244, in deco
+    f()
+    ~^^
+  File "/home/runner/work/achm-tests/achm-tests/notify.py", line 132, in <lambda>
+    case(f'«По плану» при включённом PIN, повтор {i}')(lambda i=i: round_(i))
+                                                                   ~~~~~~^^^
+  File "/home/runner/work/achm-tests/achm-tests/notify.py", line 88, in round_
+    launch('Введите PIN')
+    ~~~~~~^^^^^^^^^^^^^^^
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 207, in launch
+    wait(wait_for, 60)
+    ~~~~^^^^^^^^^^^^^^
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 90, in wait
+    raise AssertionError(f'нет на экране: {text if isinstance(text, str) else text.pattern!r}')
+AssertionError: нет на экране: 'Введите PIN'
+06:52:21 последние завершения процесса []
+06:52:21 === «По плану» при включённом PIN, повтор 4
+06:53:30     'Fri, Dec 25 Fri, Dec 25' TextView [103, 226, 1021, 287] clickable
+06:53:30     'Gmail Gmail' TextView [310, 1413, 519, 1685] clickable
+06:53:30     'Photos Photos' TextView [561, 1413, 770, 1685] clickable
+06:53:30     'YouTube YouTube' TextView [812, 1413, 1021, 1685] clickable
+06:53:30     'Home' View [0, 136, 1080, 2274]
+06:53:30     'Phone Phone' TextView [73, 1788, 255, 1993] clickable
+06:53:30     'Messages Messages' TextView [324, 1788, 506, 1993] clickable
+06:53:30     'Chrome Chrome' TextView [575, 1788, 757, 1993] clickable
+06:53:30     'Gmail Predicted app: Gmail' TextView [826, 1788, 1007, 1993] clickable
+06:53:30     'Search' FrameLayout [72, 2052, 1007, 2225] clickable
+06:53:30     'Google app' ImageView [83, 2072, 215, 2204] clickable
+06:53:30     'Voice search' ImageView [732, 2052, 864, 2225] clickable
+06:53:30     'Google Lens' ImageButton [864, 2052, 996, 2225] clickable
+Traceback (most recent call last):
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 244, in deco
+    f()
+    ~^^
+  File "/home/runner/work/achm-tests/achm-tests/notify.py", line 132, in <lambda>
+    case(f'«По плану» при включённом PIN, повтор {i}')(lambda i=i: round_(i))
+                                                                   ~~~~~~^^^
+  File "/home/runner/work/achm-tests/achm-tests/notify.py", line 88, in round_
+    launch('Введите PIN')
+    ~~~~~~^^^^^^^^^^^^^^^
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 207, in launch
+    wait(wait_for, 60)
+    ~~~~^^^^^^^^^^^^^^
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 90, in wait
+    raise AssertionError(f'нет на экране: {text if isinstance(text, str) else text.pattern!r}')
+AssertionError: нет на экране: 'Введите PIN'
+06:53:31 последние завершения процесса []
+06:53:31 === «По плану» при включённом PIN, повтор 5
+06:54:40     'Fri, Dec 25 Fri, Dec 25' TextView [103, 226, 1021, 287] clickable
+06:54:40     'Gmail Gmail' TextView [310, 1413, 519, 1685] clickable
+06:54:40     'Photos Photos' TextView [561, 1413, 770, 1685] clickable
+06:54:40     'YouTube YouTube' TextView [812, 1413, 1021, 1685] clickable
+06:54:40     'Home' View [0, 136, 1080, 2274]
+06:54:40     'Phone Phone' TextView [73, 1788, 255, 1993] clickable
+06:54:40     'Messages Messages' TextView [324, 1788, 506, 1993] clickable
+06:54:40     'Chrome Chrome' TextView [575, 1788, 757, 1993] clickable
+06:54:40     'Gmail Predicted app: Gmail' TextView [826, 1788, 1007, 1993] clickable
+06:54:40     'Search' FrameLayout [72, 2052, 1007, 2225] clickable
+06:54:40     'Google app' ImageView [83, 2072, 215, 2204] clickable
+06:54:40     'Voice search' ImageView [732, 2052, 864, 2225] clickable
+06:54:40     'Google Lens' ImageButton [864, 2052, 996, 2225] clickable
+Traceback (most recent call last):
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 244, in deco
+    f()
+    ~^^
+  File "/home/runner/work/achm-tests/achm-tests/notify.py", line 132, in <lambda>
+    case(f'«По плану» при включённом PIN, повтор {i}')(lambda i=i: round_(i))
+                                                                   ~~~~~~^^^
+  File "/home/runner/work/achm-tests/achm-tests/notify.py", line 88, in round_
+    launch('Введите PIN')
+    ~~~~~~^^^^^^^^^^^^^^^
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 207, in launch
+    wait(wait_for, 60)
+    ~~~~^^^^^^^^^^^^^^
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 90, in wait
+    raise AssertionError(f'нет на экране: {text if isinstance(text, str) else text.pattern!r}')
+AssertionError: нет на экране: 'Введите PIN'
+06:54:41 последние завершения процесса []
+06:54:41 === «По плану» при включённом PIN, повтор 6
+06:55:50     'Fri, Dec 25 Fri, Dec 25' TextView [103, 226, 1021, 287] clickable
+06:55:50     'Gmail Gmail' TextView [310, 1413, 519, 1685] clickable
+06:55:50     'Photos Photos' TextView [561, 1413, 770, 1685] clickable
+06:55:50     'YouTube YouTube' TextView [812, 1413, 1021, 1685] clickable
+06:55:50     'Home' View [0, 136, 1080, 2274]
+06:55:50     'Phone Phone' TextView [73, 1788, 255, 1993] clickable
+06:55:50     'Messages Messages' TextView [324, 1788, 506, 1993] clickable
+06:55:50     'Chrome Chrome' TextView [575, 1788, 757, 1993] clickable
+06:55:50     'Gmail Predicted app: Gmail' TextView [826, 1788, 1007, 1993] clickable
+06:55:50     'Search' FrameLayout [72, 2052, 1007, 2225] clickable
+06:55:50     'Google app' ImageView [83, 2072, 215, 2204] clickable
+06:55:50     'Voice search' ImageView [732, 2052, 864, 2225] clickable
+06:55:50     'Google Lens' ImageButton [864, 2052, 996, 2225] clickable
+Traceback (most recent call last):
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 244, in deco
+    f()
+    ~^^
+  File "/home/runner/work/achm-tests/achm-tests/notify.py", line 132, in <lambda>
+    case(f'«По плану» при включённом PIN, повтор {i}')(lambda i=i: round_(i))
+                                                                   ~~~~~~^^^
+  File "/home/runner/work/achm-tests/achm-tests/notify.py", line 88, in round_
+    launch('Введите PIN')
+    ~~~~~~^^^^^^^^^^^^^^^
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 207, in launch
+    wait(wait_for, 60)
+    ~~~~^^^^^^^^^^^^^^
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 90, in wait
+    raise AssertionError(f'нет на экране: {text if isinstance(text, str) else text.pattern!r}')
+AssertionError: нет на экране: 'Введите PIN'
+06:55:51 последние завершения процесса []
+06:55:51 === «По плану» при включённом PIN, повтор 7
+06:57:00     'Fri, Dec 25 Fri, Dec 25' TextView [103, 226, 1021, 287] clickable
+06:57:00     'Gmail Gmail' TextView [310, 1413, 519, 1685] clickable
+06:57:00     'Photos Photos' TextView [561, 1413, 770, 1685] clickable
+06:57:00     'YouTube YouTube' TextView [812, 1413, 1021, 1685] clickable
+06:57:00     'Home' View [0, 136, 1080, 2274]
+06:57:00     'Phone Phone' TextView [73, 1788, 255, 1993] clickable
+06:57:00     'Messages Messages' TextView [324, 1788, 506, 1993] clickable
+06:57:00     'Chrome Chrome' TextView [575, 1788, 757, 1993] clickable
+06:57:00     'Gmail Predicted app: Gmail' TextView [826, 1788, 1007, 1993] clickable
+06:57:00     'Search' FrameLayout [72, 2052, 1007, 2225] clickable
+06:57:00     'Google app' ImageView [83, 2072, 215, 2204] clickable
+06:57:00     'Voice search' ImageView [732, 2052, 864, 2225] clickable
+06:57:00     'Google Lens' ImageButton [864, 2052, 996, 2225] clickable
+Traceback (most recent call last):
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 244, in deco
+    f()
+    ~^^
+  File "/home/runner/work/achm-tests/achm-tests/notify.py", line 132, in <lambda>
+    case(f'«По плану» при включённом PIN, повтор {i}')(lambda i=i: round_(i))
+                                                                   ~~~~~~^^^
+  File "/home/runner/work/achm-tests/achm-tests/notify.py", line 88, in round_
+    launch('Введите PIN')
+    ~~~~~~^^^^^^^^^^^^^^^
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 207, in launch
+    wait(wait_for, 60)
+    ~~~~^^^^^^^^^^^^^^
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 90, in wait
+    raise AssertionError(f'нет на экране: {text if isinstance(text, str) else text.pattern!r}')
+AssertionError: нет на экране: 'Введите PIN'
+06:57:01 последние завершения процесса []
+06:57:01 === «По плану» при включённом PIN, повтор 8
+06:58:10     'Fri, Dec 25 Fri, Dec 25' TextView [103, 226, 1021, 287] clickable
+06:58:10     'Gmail Gmail' TextView [310, 1413, 519, 1685] clickable
+06:58:10     'Photos Photos' TextView [561, 1413, 770, 1685] clickable
+06:58:10     'YouTube YouTube' TextView [812, 1413, 1021, 1685] clickable
+06:58:10     'Home' View [0, 136, 1080, 2274]
+06:58:10     'Phone Phone' TextView [73, 1788, 255, 1993] clickable
+06:58:10     'Messages Messages' TextView [324, 1788, 506, 1993] clickable
+06:58:10     'Chrome Chrome' TextView [575, 1788, 757, 1993] clickable
+06:58:10     'Gmail Predicted app: Gmail' TextView [826, 1788, 1007, 1993] clickable
+06:58:10     'Search' FrameLayout [72, 2052, 1007, 2225] clickable
+06:58:10     'Google app' ImageView [83, 2072, 215, 2204] clickable
+06:58:10     'Voice search' ImageView [732, 2052, 864, 2225] clickable
+06:58:10     'Google Lens' ImageButton [864, 2052, 996, 2225] clickable
+Traceback (most recent call last):
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 244, in deco
+    f()
+    ~^^
+  File "/home/runner/work/achm-tests/achm-tests/notify.py", line 132, in <lambda>
+    case(f'«По плану» при включённом PIN, повтор {i}')(lambda i=i: round_(i))
+                                                                   ~~~~~~^^^
+  File "/home/runner/work/achm-tests/achm-tests/notify.py", line 88, in round_
+    launch('Введите PIN')
+    ~~~~~~^^^^^^^^^^^^^^^
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 207, in launch
+    wait(wait_for, 60)
+    ~~~~^^^^^^^^^^^^^^
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 90, in wait
+    raise AssertionError(f'нет на экране: {text if isinstance(text, str) else text.pattern!r}')
+AssertionError: нет на экране: 'Введите PIN'
+06:58:11 последние завершения процесса []
+06:58:11 === «По плану» при включённом PIN, повтор 9
+06:59:20     'Fri, Dec 25 Fri, Dec 25' TextView [103, 226, 1021, 287] clickable
+06:59:20     'Gmail Gmail' TextView [310, 1413, 519, 1685] clickable
+06:59:20     'Photos Photos' TextView [561, 1413, 770, 1685] clickable
+06:59:20     'YouTube YouTube' TextView [812, 1413, 1021, 1685] clickable
+06:59:20     'Home' View [0, 136, 1080, 2274]
+06:59:20     'Phone Phone' TextView [73, 1788, 255, 1993] clickable
+06:59:20     'Messages Messages' TextView [324, 1788, 506, 1993] clickable
+06:59:20     'Chrome Chrome' TextView [575, 1788, 757, 1993] clickable
+06:59:20     'Gmail Predicted app: Gmail' TextView [826, 1788, 1007, 1993] clickable
+06:59:20     'Search' FrameLayout [72, 2052, 1007, 2225] clickable
+06:59:20     'Google app' ImageView [83, 2072, 215, 2204] clickable
+06:59:20     'Voice search' ImageView [732, 2052, 864, 2225] clickable
+06:59:20     'Google Lens' ImageButton [864, 2052, 996, 2225] clickable
+Traceback (most recent call last):
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 244, in deco
+    f()
+    ~^^
+  File "/home/runner/work/achm-tests/achm-tests/notify.py", line 132, in <lambda>
+    case(f'«По плану» при включённом PIN, повтор {i}')(lambda i=i: round_(i))
+                                                                   ~~~~~~^^^
+  File "/home/runner/work/achm-tests/achm-tests/notify.py", line 88, in round_
+    launch('Введите PIN')
+    ~~~~~~^^^^^^^^^^^^^^^
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 207, in launch
+    wait(wait_for, 60)
+    ~~~~^^^^^^^^^^^^^^
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 90, in wait
+    raise AssertionError(f'нет на экране: {text if isinstance(text, str) else text.pattern!r}')
+AssertionError: нет на экране: 'Введите PIN'
+06:59:21 последние завершения процесса []
+06:59:21 === «По плану» при включённом PIN, повтор 10
+07:00:30     'Fri, Dec 25 Fri, Dec 25' TextView [103, 226, 1021, 287] clickable
+07:00:30     'Gmail Gmail' TextView [310, 1413, 519, 1685] clickable
+07:00:30     'Photos Photos' TextView [561, 1413, 770, 1685] clickable
+07:00:30     'YouTube YouTube' TextView [812, 1413, 1021, 1685] clickable
+07:00:30     'Home' View [0, 136, 1080, 2274]
+07:00:30     'Phone Phone' TextView [73, 1788, 255, 1993] clickable
+07:00:30     'Messages Messages' TextView [324, 1788, 506, 1993] clickable
+07:00:30     'Chrome Chrome' TextView [575, 1788, 757, 1993] clickable
+07:00:30     'Gmail Predicted app: Gmail' TextView [826, 1788, 1007, 1993] clickable
+07:00:30     'Search' FrameLayout [72, 2052, 1007, 2225] clickable
+07:00:30     'Google app' ImageView [83, 2072, 215, 2204] clickable
+07:00:30     'Voice search' ImageView [732, 2052, 864, 2225] clickable
+07:00:30     'Google Lens' ImageButton [864, 2052, 996, 2225] clickable
+Traceback (most recent call last):
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 244, in deco
+    f()
+    ~^^
+  File "/home/runner/work/achm-tests/achm-tests/notify.py", line 132, in <lambda>
+    case(f'«По плану» при включённом PIN, повтор {i}')(lambda i=i: round_(i))
+                                                                   ~~~~~~^^^
+  File "/home/runner/work/achm-tests/achm-tests/notify.py", line 88, in round_
+    launch('Введите PIN')
+    ~~~~~~^^^^^^^^^^^^^^^
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 207, in launch
+    wait(wait_for, 60)
+    ~~~~^^^^^^^^^^^^^^
+  File "/home/runner/work/achm-tests/achm-tests/lib.py", line 90, in wait
+    raise AssertionError(f'нет на экране: {text if isinstance(text, str) else text.pattern!r}')
+AssertionError: нет на экране: 'Введите PIN'
+07:00:31 последние завершения процесса []
+FAIL  подготовка: программа, разминка с весом, PIN: нет на экране: '^(Дальше|Next)$'
+FAIL  «По плану» при включённом PIN, повтор 1: нет на экране: 'Введите PIN'
+FAIL  «По плану» при включённом PIN, повтор 2: нет на экране: 'Введите PIN'
+FAIL  «По плану» при включённом PIN, повтор 3: нет на экране: 'Введите PIN'
+FAIL  «По плану» при включённом PIN, повтор 4: нет на экране: 'Введите PIN'
+FAIL  «По плану» при включённом PIN, повтор 5: нет на экране: 'Введите PIN'
+FAIL  «По плану» при включённом PIN, повтор 6: нет на экране: 'Введите PIN'
+FAIL  «По плану» при включённом PIN, повтор 7: нет на экране: 'Введите PIN'
+FAIL  «По плану» при включённом PIN, повтор 8: нет на экране: 'Введите PIN'
+FAIL  «По плану» при включённом PIN, повтор 9: нет на экране: 'Введите PIN'
+FAIL  «По плану» при включённом PIN, повтор 10: нет на экране: 'Введите PIN'
+
