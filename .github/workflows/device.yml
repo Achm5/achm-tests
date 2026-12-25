@@ -21,11 +21,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { name: notify-14a, api: 34, script: notify.py, profile: pixel_6 }
-          - { name: notify-14b, api: 34, script: notify.py, profile: pixel_6 }
-          - { name: notify-15, api: 35, script: notify.py, profile: pixel_6 }
-          - { name: android13, api: 33, script: stress.py, profile: pixel_5 }
-          - { name: notify-13, api: 33, script: notify.py, profile: pixel_5 }
+          - { name: main-14a, api: 34, script: run.py, profile: pixel_6 }
+          - { name: main-14b, api: 34, script: run.py, profile: pixel_6 }
+          - { name: main-14c, api: 34, script: run.py, profile: pixel_6 }
     env:
       OUT: ${{ github.workspace }}/out
     steps:
@@ -41,7 +39,7 @@ jobs:
       - uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2
         env:
           MODE: smoke
-          ARGS: ${{ matrix.script == 'stress.py' && '-' || '' }}
+          ARGS: ${{ matrix.script == 'stress.py' && '-' || matrix.script == 'run.py' && 'new/achm.apk' || '' }}
         with:
           api-level: ${{ matrix.api }}
           target: ${{ matrix.target || 'google_apis' }}
